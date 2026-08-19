@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.22
+streamlit>=1.36
+mysql-connector-python>=8.4
+python-dotenv>=1.0
